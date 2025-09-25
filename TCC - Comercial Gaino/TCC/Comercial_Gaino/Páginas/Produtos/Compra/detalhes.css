@@ -1,0 +1,231 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff3e0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #231d1e;
+    padding-block: 15px;
+
+}
+
+.logo img {
+    max-width: 200px;
+    padding-top: 5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 10px 15px;
+    transition: border-bottom 0.1s ease;
+    border-radius: 5px;
+}
+
+nav ul li a.ativo {
+    border-bottom: 3px solid #EBBC3B;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    border-bottom: 3px solid #EBBC3B;
+}
+
+@media (max-width:579px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul li a {
+        padding: 0px 2px;
+        font-size: .9rem;
+    }
+}
+
+/* =================== DETALHE DO PRODUTO =================== */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.produtos {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.produto {
+    background: #fff;
+    border-radius: 16px;
+    padding: 25px;
+    border: 1px solid #e6e6e6;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: center;
+    max-width: 900px;
+    width: 100%;
+}
+
+/* Imagem do produto */
+.produto img {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.produto img:hover {
+    transform: scale(1.05);
+}
+
+/* Informações do produto */
+.produto h3 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2c2c2c;
+    margin-bottom: 15px;
+}
+
+.produto p {
+    font-size: 22px;
+    font-weight: 600;
+    color: #c62828;
+    margin: 10px 0;
+}
+
+.produto strong {
+    color: #231d1e;
+}
+
+.produto small {
+    display: block;
+    margin: 8px 0 18px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Formulário de compra */
+.produto form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.produto label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    text-align: left;
+    color: #444;
+}
+
+.produto input[type="number"] {
+    width: 100px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    transition: border-color 0.2s;
+}
+
+.produto input[type="number"]:focus {
+    border-color: #EBBC3B;
+    outline: none;
+}
+
+/* Botão de compra */
+.produto button {
+    padding: 15px;
+    background: #EBBC3B;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.produto button:hover {
+    background: #d1a534;
+    transform: translateY(-2px);
+}
+
+/* Link voltar */
+.produto a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: #880606;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.produto a:hover {
+    font-size: 100%;
+    transition: 0.1s;
+}
+
+.quantidade-container {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 10px 0 20px;
+}
+
+.btn-quantidade {
+    width: 40px;
+    height: 40px;
+    border: none;
+    background: #880606;
+    color: #fff;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-quantidade:hover {
+    background: #a11a1a;
+    transform: scale(1.05);
+}
+
+#qtd {
+    width: 60px;
+    height: 40px;
+    border: none;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    outline: none;
+} 

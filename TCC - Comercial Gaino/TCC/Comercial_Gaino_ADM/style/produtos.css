@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fff5edda;
+}
+
+.barra-pesquisa {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.barra-pesquisa input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.barra-pesquisa button {
+    background-color: #880606;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.barra-pesquisa button:hover {
+    background-color: #a80000;
+}
+
+.container-css {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #231d1e;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+}
+
+.sidebar .logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar .logo img {
+    max-width: 150px;
+}
+
+.sidebar h2 {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    padding: 15px 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s;
+    border-radius: 8px;
+}
+
+.menu li:hover,
+.menu li.ativo {
+    background-color: #333;
+}
+
+.conteudo {
+    flex-grow: 1;
+    padding: 40px;
+    margin-left: 250px;
+    background-color: #fff5edda;
+}
+
+
+.conteudo h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.produtos {
+    margin-top: 30px;
+}
+
+.produtos table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.produtos th,
+.produtos td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.produtos th {
+    background-color: #880606;
+    color: white;
+}
+
+.produtos td:last-child {
+    display: flex;
+    gap: 10px;
+}
+
+.produtos a.editar {
+    color: #1e90ff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.produtos a.excluir {
+    color: #d63031;
+    font-size: 18px;
+}
+
+.paginacao {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.paginacao a {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    background: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.paginacao a:hover {
+    background: #EBBC3B;
+    color: #fff;
+    border-color: #EBBC3B;
+    transform: translateY(-2px);
+}
+
+.paginacao a.ativo {
+    background: #EBBC3B;
+    color: #fff;
+    border-color: #EBBC3B;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.feedback-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1050;
+}
+
+.feedback-btn button {
+    background-color: #FFD43B;
+    border: none;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    font-size: 24px;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.feedback-btn button:hover {
+    background-color: #ffc107;
+    transform: scale(1.1);
+}
